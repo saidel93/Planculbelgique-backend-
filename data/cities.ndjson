@@ -1,0 +1,24 @@
+{"_id": "ville-bruxelles", "_type": "ville", "nom": "Bruxelles", "slug": {"_type": "slug", "current": "bruxelles"}}
+{"_id": "ville-charleroi", "_type": "ville", "nom": "Charleroi", "slug": {"_type": "slug", "current": "charleroi"}}
+{"_id": "ville-liege", "_type": "ville", "nom": "Liège", "slug": {"_type": "slug", "current": "liege"}}
+{"_id": "ville-namur", "_type": "ville", "nom": "Namur", "slug": {"_type": "slug", "current": "namur"}}
+{"_id": "ville-mons", "_type": "ville", "nom": "Mons", "slug": {"_type": "slug", "current": "mons"}}
+{"_id": "ville-tournai", "_type": "ville", "nom": "Tournai", "slug": {"_type": "slug", "current": "tournai"}}
+{"_id": "ville-verviers", "_type": "ville", "nom": "Verviers", "slug": {"_type": "slug", "current": "verviers"}}
+{"_id": "ville-arlon", "_type": "ville", "nom": "Arlon", "slug": {"_type": "slug", "current": "arlon"}}
+{"_id": "ville-la-louviere", "_type": "ville", "nom": "La Louvière", "slug": {"_type": "slug", "current": "la-louviere"}}
+{"_id": "ville-mouscron", "_type": "ville", "nom": "Mouscron", "slug": {"_type": "slug", "current": "mouscron"}}
+{"_id": "ville-huy", "_type": "ville", "nom": "Huy", "slug": {"_type": "slug", "current": "huy"}}
+{"_id": "ville-wavre", "_type": "ville", "nom": "Wavre", "slug": {"_type": "slug", "current": "wavre"}}
+{"_id": "ville-nivelles", "_type": "ville", "nom": "Nivelles", "slug": {"_type": "slug", "current": "nivelles"}}
+{"_id": "ville-seraing", "_type": "ville", "nom": "Seraing", "slug": {"_type": "slug", "current": "seraing"}}
+{"_id": "ville-ottignies-louvain-la-neuve", "_type": "ville", "nom": "Ottignies-Louvain-la-Neuve", "slug": {"_type": "slug", "current": "ottignies-louvain-la-neuve"}}
+{"_id": "ville-braine-lalleud", "_type": "ville", "nom": "Braine-l'Alleud", "slug": {"_type": "slug", "current": "braine-lalleud"}}
+{"_id": "ville-ixelles", "_type": "ville", "nom": "Ixelles", "slug": {"_type": "slug", "current": "ixelles"}}
+{"_id": "ville-schaerbeek", "_type": "ville", "nom": "Schaerbeek", "slug": {"_type": "slug", "current": "schaerbeek"}}
+{"_id": "ville-anderlecht", "_type": "ville", "nom": "Anderlecht", "slug": {"_type": "slug", "current": "anderlecht"}}
+{"_id": "ville-uccle", "_type": "ville", "nom": "Uccle", "slug": {"_type": "slug", "current": "uccle"}}
+{"_id": "ville-etterbeek", "_type": "ville", "nom": "Etterbeek", "slug": {"_type": "slug", "current": "etterbeek"}}
+{"_id": "ville-saint-gilles", "_type": "ville", "nom": "Saint-Gilles", "slug": {"_type": "slug", "current": "saint-gilles"}}
+{"_id": "ville-spa", "_type": "ville", "nom": "Spa", "slug": {"_type": "slug", "current": "spa"}}
+{"_id": "ville-dinant", "_type": "ville", "nom": "Dinant", "slug": {"_type": "slug", "current": "dinant"}}
